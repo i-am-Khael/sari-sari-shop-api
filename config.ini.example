@@ -1,0 +1,10 @@
+[DATABASE]
+HOST='127.0.0.1'
+PORT='3306'
+DBNAME='sari_sari_shop_db'
+DBUSER='root'
+DBPASS=''
+CHARSET='utf8mb4'
+
+[JWT]
+JWT_SECRET='secret_a23adacb35a15a2afea8e306e7792d7cbb54d31b395fce95f8af65217d43cd92'
