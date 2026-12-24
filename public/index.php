@@ -14,6 +14,9 @@
   $bs->setSession();
 
   $router
+    ->post("/api/v2/auth/register", [Controllers\Auth::class, 'register'])
+    ->post("/api/v2/auth/login", [Controllers\Auth::class, 'login'])
+
     ->get("/", [Controllers\Home::class, 'home']);
 
   $router->resolve($_SERVER["REQUEST_METHOD"], $_SERVER["REQUEST_URI"]);
